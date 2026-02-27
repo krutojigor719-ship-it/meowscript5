@@ -1,0 +1,9 @@
+--[[
+	WARNING: Heads up! This script has not been verified by ScriptBlox. Use at your own risk!
+]]
+--// Made By TheVex0n \\--
+--\\ Thanks For Using //
+-- https://discord.gg/68bhm3FvSX
+pcall(function()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/DiosDi/VexonHub/main/Loader-VexonHub"))()
+end)
